@@ -1,1 +1,1 @@
-[ВК Клуб](https://vk.com/devdrift)
+[🌟 ВК Клуб](https://vk.com/devdrift)
